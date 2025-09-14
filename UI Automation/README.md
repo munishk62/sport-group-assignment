@@ -1,0 +1,1 @@
+How to run the test: pytest --maxfail=1 --disable-warnings -q tests/
